@@ -62,9 +62,6 @@ My engineering approach is grounded in strong software engineering fundamentals,
   
   <img src="https://cdn4.iconfinder.com/data/icons/redis-2/1451/Untitled-2-512.png" height="30" alt="Redis logo" />
   <img width="12" />
-
-  <img src="https://media.licdn.com/dms/image/v2/D4D12AQEXqMPuCz0UYA/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1705872320895?e=2147483647&v=beta&t=H0gsnJBKUe5tfXKdcZXT3invJGKja2y_QRlRsB6Uz0g" height="30" alt="MediatR logo" />
-  <img width="12" />
   
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" alt="azure logo"  />
   <img width="12" />
